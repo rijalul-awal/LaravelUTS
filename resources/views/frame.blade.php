@@ -27,7 +27,7 @@
 <div class="container mt-4 mb-4">
 
     <!-- First Frame -->
-    <div class="frame-header">First Frame: Name and Address</div>
+    <div class="frame-header">Rijalul Awal Ahmad</div>
     <div class="frame-box bg-white text-dark">
         <p>Name: <strong>Rijalul Awal</strong></p>
         <p>Address: 123 Flower Street, Bandung</p>
